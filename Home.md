@@ -1,0 +1,1 @@
+Welcome to the World_Warriors_Relics wiki!
