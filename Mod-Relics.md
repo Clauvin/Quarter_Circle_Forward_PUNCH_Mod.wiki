@@ -2,6 +2,7 @@
 
 | Name  | Rarity | Effect | Inspiration |
 | :---:   | :---: | :---: | :---: |
+| Spiky Bracers | Uncommon | When you get it, choose 2 2 or 3-cost Skill or Power in your deck. They cost 1-less now. | Chun-Li's iconic bracers. |
 | Fighting Gloves | Rare | Upgrades outside of fights allow to upgrade one extra card. | Ryu's usual gloves. |
 
 
