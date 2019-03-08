@@ -2,9 +2,13 @@
 
 | Name  | Rarity | Effect | Inspiration |
 | :---:   | :---: | :---: | :---: |
-
 | Fighting Gloves | Rare | Upgrades outside of fights allow to upgrade one extra card. | Ryu's usual gloves. |
-
+| Everlasting Flame | ??? | ??? | Ken's fire attacks. |
+| Red Gi | ??? | ??? | Ken's fighting clothes. |
+| Hair Gel | ??? | ??? | Guile's impossible hair cut. |
+| Chain with Nametags | ??? | ??? | Guile's relationship with Charlie. |
+| Army Boots | ??? | ??? | Guile's boots. |
+| Self Sustaining Sonic Boom | ??? | ??? | Guile's trademark projectile. |
 
 # Relics Implemented
 
