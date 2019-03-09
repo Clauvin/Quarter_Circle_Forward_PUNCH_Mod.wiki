@@ -1,6 +1,6 @@
 # Relics To Implement
 
-| Name  | Rarity | Effect | Inspiration |
+| Name | Rarity | Effect | Inspiration |
 | :---:   | :---: | :---: | :---: |
 | Fighting Gloves | Rare | Upgrades outside of fights allow to upgrade one extra card. | Ryu's usual gloves. |
 | Everlasting Flame | ??? | ??? | Ken's fire attacks. |
