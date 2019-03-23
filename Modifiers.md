@@ -1,0 +1,2 @@
+- Wandering Warrior - Starts with extra Duffel Bag, Fighting Gloves, Red Headband and 65% Max HP.
+- Blue Jade - Starts with extra Spiky Bracers, White Boots, Handcuffs and 65% Max HP.
