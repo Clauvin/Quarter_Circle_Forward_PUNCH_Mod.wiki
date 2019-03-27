@@ -1,2 +1,8 @@
-- Wandering Warrior - Starts with extra Duffel Bag, Fighting Gloves, Red Headband and 65% Max HP.
-- Blue Jade - Starts with extra Spiky Bracers, White Boots, Handcuffs and 65% Max HP.
+| Name | Type | Comment |
+| :---:   | :---: | :---: |
+| Wandering Warrior | Gain at start Duffel Bag, Fighting Gloves and Red Headband. | |
+| Blue Jade | Gain at start Spiky Bracers, White Boots, Handcuffs | |
+| Wait, No Rest Between Rounds? | Start with 65% Max HP. | Specific to try to even out the extra abilities that the thematical modifiers above bring. |
+| Fresh Start | Start without any starting relic. | |
+| Half Health Bar | Start with 50% Max HP. | Inspiration from this and "Quarter" came from SF Alpha 3. |
+| Quartar Health Bar | Start with 25% Max HP. |  |
