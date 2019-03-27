@@ -1,1 +1,1 @@
-Welcome to the World_Warriors_Relics wiki!
+Welcome to the World Warriors Relics wiki! Here there will be information about the content that the mod brings to Slay The Spire.
