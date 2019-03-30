@@ -5,4 +5,4 @@
 | Wait, No Rest Between Rounds? | Start with 65% Max HP. | Specific to try to even out the extra abilities that the thematical modifiers above bring. |
 | Fresh Start | Start without any starting relic. | |
 | Half Health Bar | Start with 50% Max HP. | Inspiration from this and "Quarter" came from SF Alpha 3. |
-| Quartar Health Bar | Start with 25% Max HP. |  |
+| Quarter Health Bar | Start with 25% Max HP. |  |
