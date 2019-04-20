@@ -5,7 +5,6 @@
 | Everlasting Flame | ??? | ??? |
 | Red Gi | ??? | ??? |
 | Hair Spray | ??? | ??? |
-| Chain with Nametags | ??? | ??? |
 | Cellphone | ??? | ??? |
 
 
@@ -14,6 +13,7 @@
 | Name  | Rarity | Effect |
 | :---:   | :---: | :---: |
 | Army Boots | Common | Once per battle, if your Block is broken, lose any Frail and Vulnerable you have. |
+| Chain with Nametags | Uncommon | Every time you gain Block, gain 1 Temporary HP. |
 | Duffel Bag | Uncommon | For the next 4 non-event, non-boss fights you win, gain in the first 1 Bandage Up, the second 1 Panacea and in each one of the last 2 fights 1 random common relic. |
 | Fighting Gloves | Rare | Right click on it to use. Each 4 rooms, gain one charge. At Rest Rooms, right click on this relic before picking an option to spend all the charges and upgrade 1 chosen card for each charge spent. Starts with 1 charge. |
 | Handcuffs | Rare | Each combat, the first enemy that receives unblocked attack damage gains 3 Unsteady, loses 2 Strength and is Stunned for 1 turn. |
