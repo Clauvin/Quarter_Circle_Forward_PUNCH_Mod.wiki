@@ -10,15 +10,21 @@ Eventually, I believe that it will, since it's my intent to do it so. Still, the
 
 3 - Loss of fun: this is a hobby project. If the fun in working at it is lost, I will find it back, but that may take a while.
 
+## Can you give a timetable of when the mod will be complete?
+
+...when the stars align for it to be complete? Honestly, I can't. Things that I thought easy were harder than expected and life has a knack for messing up expectations and predictions, specially in Computer Science.
+
+So, let's go with "it's done when it's done".
+
 ## Do you intend to add content inspired by other games?
 
-When I started, the focus was in using SSF2: The New Challengers as an inspiration... but then ideas kept showing up. So yes, while the MAIN focus is SSF2:TNC...
+When I started, the focus was to use SSF2: The New Challengers as an inspiration... but then ideas kept showing up. So yes, while the MAIN focus is SSF2:TNC...
 
 ...other inspirations will be used, while keeping the focus on fighting games.
 
 ## Cool! May I give some ideas?
 
-Yes! Make an issue for them. While I'm not going to implement all ideas that show up, sure, I will read them, if I like them, I may work on them to add them in the mod, or use them as inspiration.
+Yes! Make an issue for them. While I'm not going to implement all ideas that show up, sure, I will read them, if I like them, I may work on them to add them in the mod (no promises about entering in exactly as initially described for you), or use them as inspiration for another content.
 
 ## My idea is not in the mod? T_T
 
@@ -36,6 +42,12 @@ Well, some advice then:
 
 4 - If I don't want to add your idea to the mod even after considering the points above... well, this is a hobby project of mine, the final decision of what gets in and out is mine. Maybe the idea is good but too complicated, or is too much work for the payoff, or I simply do not want to add it in. At this point, I suggest that if you really, REALLY want that idea as part of a mod, that you prepare yourself and make a mod of your own.
 
+In that case, see the question below.
+
 ## I want to make a mod for Slay The Spire, do you have some advice?
 
 Sure! Know programming and Java basics, start [here](https://github.com/daviscook477/BaseMod/wiki) and check out the Slay The Spire Discord server, the #modding channel there is a good place for tips, some fun and questions about the code.
+
+## Some specific advice?
+
+Send me an issue, don't know when I will be able to read it but I will try to at least point you in the right direction.
