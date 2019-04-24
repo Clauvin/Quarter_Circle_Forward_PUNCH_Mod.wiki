@@ -56,7 +56,7 @@ Send me an issue, don't know when I will be able to read it but I will try to at
 
 ## I want to help to make this mod, can I?
 
-Sure! Just remember that this mod follows CC BY 3.0, so any content that you create for it is public domain if the person credits the people who worked on it.
+Sure! Just remember that this mod follows [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), read it before jumping in.
 
 ## Great, which help do you need?
 
