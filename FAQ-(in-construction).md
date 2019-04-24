@@ -46,7 +46,9 @@ In that case, see the question below.
 
 ## I want to make a mod for Slay The Spire, do you have some advice?
 
-Sure! Know programming and Java basics, start [here](https://github.com/daviscook477/BaseMod/wiki) and check out the Slay The Spire Discord server, the #modding channel there is a good place for tips, some fun and questions about the code.
+Sure! Know programming and Java basics, start [here](https://github.com/daviscook477/BaseMod/wiki) and check out the Slay The Spire Discord server, the #modding channel there is a great place for tips, some fun and questions about the code.
+
+Also, when there, check the pins.
 
 ## Some specific advice?
 
