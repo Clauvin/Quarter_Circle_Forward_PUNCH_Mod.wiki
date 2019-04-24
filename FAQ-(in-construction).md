@@ -53,3 +53,24 @@ Also, when there, check the pins.
 ## Some specific advice?
 
 Send me an issue, don't know when I will be able to read it but I will try to at least point you in the right direction.
+
+## I want to help to make this mod, can I?
+
+Sure! Just remember that this mod follows CC BY 3.0, so any content that you create for it is public domain if the person credits the people who worked on it.
+
+## Great, which help do you need?
+
+In the future, I may add a page in the wiki pointing to stuff that I need help with. But usually:
+
+* Relic images for relics already implemented with temp images. I can do them, but I'm not an artistically trained person, so it takes a while to reach a level of quality that I'm satisfied with.
+* Card images. Same as above, with the extra difficulty of the image's size.
+* Sound effects. While I do have experience creating and mixing sould effects, having someone else doing them would be good.
+* Programming content (relics, cards, etc, etc).
+
+## So, I want to help, and don't have the time, but I have **MONEY**! If I pay you some coffee, it helps?
+
+...that depends. Donations mean that I would be able to not work for a while to spend time in the mod. That would be good... but how much time I have that can be focused in this mod depends of how much money I do receive, how much is received regulary each month...
+
+...and how many copyright shenanigans I would have to face, that's a problem that I haven't researched yet. That's one of the reasons why the mod is inspired by SSF2:TNC, instead of being a mod based on that game.
+
+Anyway, if you want to help with money, make an issue, I will take a look at it.
