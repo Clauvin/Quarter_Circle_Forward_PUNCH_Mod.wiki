@@ -1,6 +1,6 @@
 # FAQ
 
-## The mod won't have all that's written in the roadmap? :(
+## The mod won't have all that's written in the roadmap done? :(
 
 Eventually, I believe that it will, since it's my intent to do it so. Still, there are three major obstacles that may appear during its development:
 
