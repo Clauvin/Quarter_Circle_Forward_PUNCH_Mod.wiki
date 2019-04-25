@@ -12,7 +12,7 @@ Eventually, I believe that it will, since it's my intent to do it so. Still, the
 
 ## Can you give a timetable of when the mod will be complete?
 
-...when the stars align for it to be complete? Honestly, I can't. Things that I thought easy were harder than expected, things that I thought would be hard were easy. Also, this is a hobby project, so it's not high in my priority list (still, I make an effort to keep it in the list) and life has a knack for messing up expectations and predictions.
+...when the stars align for it to be complete? Honestly, I can't. Things that I thought easy were harder than expected, things that I thought would be hard were easy. Also, this is a hobby project, so it's not high in my priority list (still, I make an effort to keep it on the list) and life has a knack for messing up expectations and predictions.
 
 So, let's go with "it's done when it's done".
 
