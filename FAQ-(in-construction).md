@@ -78,9 +78,22 @@ Sure! Just remember that this mod follows [CC BY 3.0](https://creativecommons.or
 
 In the future, I may add a page in the wiki pointing to specific stuff that I need help with. But usually:
 
-* Relic images for relics already implemented with temp images. I can do them, but I'm not an artistically trained person, so it takes a while to reach a level of quality that I'm satisfied with.
-* Card images. Same as above, with the extra difficulty of the image's size.
-* Sound effects. While I do have experience creating and mixing sould effects, having someone else doing them would be good.
+* Testing. One can never say that a code done is bug free, and that's much more true when the code is one that modifies a game and can be used with other modificators.
+
+So if you can play the mod, test specific relics/situations and inform me of any bugs that show up, it would be a big help.
+
+* Relic images for relics already implemented with temp images.
+
+ I can do them, but I'm not an artistically trained person, so it takes a while to reach a level of quality that I'm satisfied with.
+
+* Card images.
+
+ Same as above, with the extra difficulty of the image's size.
+
+* Sound effects.
+
+While I do have experience creating and mixing sould effects, having someone else doing them would be good.
+
 * Programming content (relics, cards, etc, etc).
 
 Also, about art, you don't need to have artistic abilities to help: pointing me to a resource that I can use in game (free, Creative Commons license) helps a lot too.
