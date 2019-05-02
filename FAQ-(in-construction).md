@@ -4,11 +4,11 @@
 
 Eventually, I believe that it will, since it's my intent to do it so. Still, there are three major obstacles that may appear during its development:
 
-1 - Real life issues: something more important demands my attention. When this happens, I will pause the mod development, coming back when having the time.
+**1 - Real life issues**: something more important demands my attention. When this happens, I will pause the mod development, coming back when having the time.
 
-2 - Base game updates breaking the mod: if this happens, I will have to shift my work from creating new content to fix old content.
+**2 - Base game updates breaking the mod**: if this happens, I will have to shift my work from creating new content to fix old content.
 
-3 - Loss of fun: this is a hobby project. If the fun in working at it is lost, I will find it back, but that may take a while.
+**3 - Loss of fun**: this is a hobby project. If the fun in working at it is lost, I will find it back, but that may take a while.
 
 ## Can you give a timetable of when the mod will be complete?
 
@@ -22,17 +22,17 @@ When I started, the focus was to use SSF2: The New Challengers as an inspiration
 
 ## Smash Bros will be an inspiration?
 
-No, unless the idea that the game inspires is very VERY good.
+No, unless the idea that the game inspires is very **VERY** good.
 
 ## Why not?
 
-Because if I start getting inspirations from Smash Bros, that's a door opened for basically every game ever made to serve as inspiration, and so the mod focus will be diffused, which is not my intent.
+Because if I start getting inspirations from Smash Bros, that's a door opened _for basically every game ever made_ to serve as inspiration, and so the mod focus will be diffused, which is not my intent.
 
 ## May I give some ideas?
 
 Yes! Make an issue for them.
 
-While I'm not going to implement all ideas that show up, sure, I will read them, if I like them, I may work on them to add them in the mod (no promises about entering in exactly as initially described by you), or use them as inspiration for another content.
+While I'm not going to implement all ideas that show up, sure, I will read them, if I like them, I may work on them to add them in the mod (_no promises about entering in exactly as initially described by you_), or use them as inspiration for another content.
 
 ## My idea is not in the mod? T_T
 
@@ -48,9 +48,9 @@ If your idea is good, but don't fit that frame of work, it won't enter.
 
 2 - The more polished is the idea, the better is the chance of me wanting to implement it. 
 
-So, "a relic that adds a Super bar to the player, that gets charges as you hit and gets hit up to a max of 30, and you can use 10 charges to supercharge an Attack or Skill by +50% * charges used/10" is better than "would be cool if we could have a Super bar :D".
+So, "_a relic that adds a Super bar to the player, that gets charges as you hit and gets hit up to a max of 30, and you can use 10 charges to supercharge an Attack or Skill by +50% * charges used/10_" is better than "_would be cool if we could have a Super bar :D_".
 
-3 - Some argumentation of "why this idea would be cool for the mod" is good too. Specially if gets me hyping with the possibilities.
+3 - Some argumentation of "_why this idea would be cool for the mod_" is good too. Specially if gets me hyping with the possibilities.
 
 4 - If I don't want to add your idea to the mod even after considering the points above...
 
@@ -62,7 +62,7 @@ In that case, see the question below.
 
 Sure! 
 
-Know (and if you don't, start learning) programming, game design and Java basics, start [here](https://github.com/daviscook477/BaseMod/wiki) and check out the Slay The Spire Discord server, the #modding channel there is a great place for tips, some fun and questions about the game code.
+Know (and if you don't, start learning, you can do it!) programming, game design and Java basics, start [here](https://github.com/daviscook477/BaseMod/wiki) and check out the Slay The Spire Discord server, the #modding channel there is a great place for tips, some fun and questions about the game code.
 
 Also, when there, check the pins.
 
@@ -78,23 +78,23 @@ Sure! Just remember that this mod follows [CC BY 3.0](https://creativecommons.or
 
 In the future, I may add a page in the wiki pointing to specific stuff that I need help with. But usually:
 
-* Testing. One can never say that a code done is bug free, and that's much more true when the code is one that modifies a game and can be used with other modificators.
+* **Testing**. One can never say that a code done is bug free, and that's much more true when the code is one that modifies a game and can be used with other modificators.
 
 So if you can play the mod, test specific relics/situations and inform me of any bugs that show up, it would be a big help.
 
-* Relic images for relics already implemented with temp images.
+* **Relic images for relics already implemented with temp images**.
 
- I can do them, but I'm not an artistically trained person, so it takes a while to reach a level of quality that I'm satisfied with.
+I can do them, but I'm not an artistically trained person, so it takes a while to reach a level of quality that I'm satisfied with.
 
-* Card images.
+* **Card images**.
 
  Same as above, with the extra difficulty of the image's size.
 
-* Sound effects.
+* **Sound effects**.
 
 While I do have experience creating and mixing sould effects, having someone else doing them would be good.
 
-* Programming content (relics, cards, etc, etc).
+* **Programming content (relics, cards, etc, etc)**.
 
 Also, about art, you don't need to have artistic abilities to help: pointing me to a resource that I can use in game (free, Creative Commons license) helps a lot too.
 
