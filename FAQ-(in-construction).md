@@ -12,7 +12,7 @@ Eventually, I believe that it will, since it's my intent to do it so. Still, the
 
 ## Can you give a timetable of when the mod will be complete?
 
-As a wide guess considering how much work has been done so far, all main planned relics should be done at 2020. Still, life may push this guess to 2021. Also, this is a hobby project, so it's not high in my priority list (still, I make an effort to keep it on the list).
+As a wide guess considering how much work has been done so far, all main planned relics should be done at 2020. Still, life may push this guess to 2021.
 
 ## Do you intend to add content inspired by other games?
 
