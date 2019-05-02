@@ -32,7 +32,7 @@ Because if I start getting inspirations from Smash Bros, that's a door opened fo
 
 Yes! Make an issue for them.
 
-While I'm not going to implement all ideas that show up, sure, I will read them, if I like them, I may work on them to add them in the mod (no promises about entering in exactly as initially described for you), or use them as inspiration for another content.
+While I'm not going to implement all ideas that show up, sure, I will read them, if I like them, I may work on them to add them in the mod (no promises about entering in exactly as initially described by you), or use them as inspiration for another content.
 
 ## My idea is not in the mod? T_T
 
