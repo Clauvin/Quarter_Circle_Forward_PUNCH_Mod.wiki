@@ -30,7 +30,9 @@ Because if I start getting inspirations from Smash Bros, that's a door opened fo
 
 ## May I give some ideas?
 
-Yes! Make an issue for them. While I'm not going to implement all ideas that show up, sure, I will read them, if I like them, I may work on them to add them in the mod (no promises about entering in exactly as initially described for you), or use them as inspiration for another content.
+Yes! Make an issue for them.
+
+While I'm not going to implement all ideas that show up, sure, I will read them, if I like them, I may work on them to add them in the mod (no promises about entering in exactly as initially described for you), or use them as inspiration for another content.
 
 ## My idea is not in the mod? T_T
 
@@ -40,19 +42,27 @@ Well, as I said above... I'm not going to implement all ideas that show up.
 
 Well, some advice then:
 
-1 - I'm trying to keep the focus in fighting games as inspiration here. If your idea is good, but don't fit that frame of work, it won't enter.
+1 - I'm trying to keep the focus in fighting games as inspiration here. 
 
-2 - The more polished is the idea, the better is the chance of me wanting to implement it. So, "a relic that adds a Super bar to the player, that gets charges as you hit and gets hit up to a max of 30, and you can use 10 charges to supercharge an Attack or Skill by +50% * charges used/10" is better than "would be cool if we could have a Super bar :D".
+If your idea is good, but don't fit that frame of work, it won't enter.
+
+2 - The more polished is the idea, the better is the chance of me wanting to implement it. 
+
+So, "a relic that adds a Super bar to the player, that gets charges as you hit and gets hit up to a max of 30, and you can use 10 charges to supercharge an Attack or Skill by +50% * charges used/10" is better than "would be cool if we could have a Super bar :D".
 
 3 - Some argumentation of "why this idea would be cool for the mod" is good too. Specially if gets me hyping with the possibilities.
 
-4 - If I don't want to add your idea to the mod even after considering the points above... well, this is a hobby project of mine, the final decision of what gets in and out is mine. Maybe the idea is good but too complicated, or is too much work for the payoff, or I simply do not want to add it in. At this point, I suggest that if you really, REALLY want that idea as part of a mod, that you prepare yourself and make a mod of your own.
+4 - If I don't want to add your idea to the mod even after considering the points above...
+
+...well, this is a hobby project of mine, the final decision of what gets in and out is mine. Maybe the idea is good but too complicated, or is too much work for the payoff, or I simply do not want to add it in. At this point, I suggest that if you really, REALLY want that idea as part of a mod, that you prepare yourself and make a mod of your own.
 
 In that case, see the question below.
 
 ## I want to make a mod for Slay The Spire, do you have some advice?
 
-Sure! Know programming, game design and Java basics, start [here](https://github.com/daviscook477/BaseMod/wiki) and check out the Slay The Spire Discord server, the #modding channel there is a great place for tips, some fun and questions about the code.
+Sure! 
+
+Know (and if you don't, start learning) programming, game design and Java basics, start [here](https://github.com/daviscook477/BaseMod/wiki) and check out the Slay The Spire Discord server, the #modding channel there is a great place for tips, some fun and questions about the game code.
 
 Also, when there, check the pins.
 
@@ -66,16 +76,18 @@ Sure! Just remember that this mod follows [CC BY 3.0](https://creativecommons.or
 
 ## Great, which help do you need?
 
-In the future, I may add a page in the wiki pointing to stuff that I need help with. But usually:
+In the future, I may add a page in the wiki pointing to specific stuff that I need help with. But usually:
 
 * Relic images for relics already implemented with temp images. I can do them, but I'm not an artistically trained person, so it takes a while to reach a level of quality that I'm satisfied with.
 * Card images. Same as above, with the extra difficulty of the image's size.
 * Sound effects. While I do have experience creating and mixing sould effects, having someone else doing them would be good.
 * Programming content (relics, cards, etc, etc).
 
+Also, about art, you don't need to have artistic abilities to help: pointing me to a resource that I can use in game (free, Creative Commons license) helps a lot too.
+
 ## So, I want to help, and don't have the time, but I have **MONEY**! If I pay you some coffee, it helps?
 
-...that depends. Donations mean that I would be able to not work for a while to spend time in the mod. That would be good... but how much time I have that can be focused in this mod depends of how much money I do receive, how much is received regulary each month...
+...that depends. Donations mean that I would be able to not work for a while to spend that time in the mod. That would be good... but how much time I have that can be focused in this mod depends of how much money I do receive, how much is received regulary each month, which work I have already agreed to do elsewhere...
 
 ...and how many copyright shenanigans I would have to face, that's a problem that I haven't researched yet. That's one of the reasons why the mod is inspired by SSF2:TNC, instead of being a mod directly based on that game.
 
