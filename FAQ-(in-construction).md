@@ -12,9 +12,7 @@ Eventually, I believe that it will, since it's my intent to do it so. Still, the
 
 ## Can you give a timetable of when the mod will be complete?
 
-...when the stars align for it to be complete? Honestly, I can't. Things that I thought easy were harder than expected, things that I thought would be hard were easy. Also, this is a hobby project, so it's not high in my priority list (still, I make an effort to keep it on the list) and life has a knack for messing up expectations and predictions.
-
-So, let's go with "it's done when it's done".
+As a wide guess considering how much work has been done so far, all main planned relics should be done at 2020. Still, life may push this guess to 2021. Also, this is a hobby project, so it's not high in my priority list (still, I make an effort to keep it on the list).
 
 ## Do you intend to add content inspired by other games?
 
@@ -22,7 +20,15 @@ When I started, the focus was to use SSF2: The New Challengers as an inspiration
 
 ...other inspirations will be used, while keeping the focus on fighting games.
 
-## Cool! May I give some ideas?
+## Smash Bros will be an inspiration?
+
+No, unless the idea that the game inspires is very VERY good.
+
+## Why not?
+
+Because if I start getting inspirations from Smash Bros, that's a door opened for basically every game ever made to serve as inspiration, and so the mod focus will be diffused, which is not my intent.
+
+## May I give some ideas?
 
 Yes! Make an issue for them. While I'm not going to implement all ideas that show up, sure, I will read them, if I like them, I may work on them to add them in the mod (no promises about entering in exactly as initially described for you), or use them as inspiration for another content.
 
@@ -46,7 +52,7 @@ In that case, see the question below.
 
 ## I want to make a mod for Slay The Spire, do you have some advice?
 
-Sure! Know programming and Java basics, start [here](https://github.com/daviscook477/BaseMod/wiki) and check out the Slay The Spire Discord server, the #modding channel there is a great place for tips, some fun and questions about the code.
+Sure! Know programming, game design and Java basics, start [here](https://github.com/daviscook477/BaseMod/wiki) and check out the Slay The Spire Discord server, the #modding channel there is a great place for tips, some fun and questions about the code.
 
 Also, when there, check the pins.
 
@@ -71,6 +77,6 @@ In the future, I may add a page in the wiki pointing to stuff that I need help w
 
 ...that depends. Donations mean that I would be able to not work for a while to spend time in the mod. That would be good... but how much time I have that can be focused in this mod depends of how much money I do receive, how much is received regulary each month...
 
-...and how many copyright shenanigans I would have to face, that's a problem that I haven't researched yet. That's one of the reasons why the mod is inspired by SSF2:TNC, instead of being a mod based on that game.
+...and how many copyright shenanigans I would have to face, that's a problem that I haven't researched yet. That's one of the reasons why the mod is inspired by SSF2:TNC, instead of being a mod directly based on that game.
 
 Anyway, if you want to help with money, make an issue, I will take a look at it.
