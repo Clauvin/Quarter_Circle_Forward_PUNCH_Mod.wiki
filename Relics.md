@@ -4,6 +4,7 @@
 | :---:   | :---: | :---: |
 | Redundant Skeleton (temp name) | Shop | ??? |
 | Redundant Blood (temp name) | Shop | ??? |
+| School Backpack | Uncommon | ??? |
 
 # Relics Implemented
 
