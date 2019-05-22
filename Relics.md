@@ -2,7 +2,6 @@
 
 | Name | Rarity | Effect |
 | :---:   | :---: | :---: |
-| Red Gi | ??? | ??? |
 | Pink Gi | Uncommon | ??? |
 | Redundant Skeleton (temp name) | ??? | ??? |
 | Redundant Blood (temp name) | ??? | ??? |
