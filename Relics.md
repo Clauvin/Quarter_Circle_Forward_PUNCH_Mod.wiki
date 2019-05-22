@@ -2,9 +2,8 @@
 
 | Name | Rarity | Effect |
 | :---:   | :---: | :---: |
-| Pink Gi | Uncommon | ??? |
-| Redundant Skeleton (temp name) | ??? | ??? |
-| Redundant Blood (temp name) | ??? | ??? |
+| Redundant Skeleton (temp name) | Shop | ??? |
+| Redundant Blood (temp name) | Shop | ??? |
 
 # Relics Implemented
 
