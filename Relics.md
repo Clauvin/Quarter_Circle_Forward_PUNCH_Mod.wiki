@@ -2,9 +2,7 @@
 
 | Name | Rarity | Effect |
 | :---:   | :---: | :---: |
-| Everlasting Flame | ??? | ??? |
 | Red Gi | ??? | ??? |
-| Cellphone | ??? | ??? |
 | Pink Gi | Uncommon | ??? |
 | Redundant Skeleton (temp name) | ??? | ??? |
 | Redundant Blood (temp name) | ??? | ??? |
@@ -15,11 +13,14 @@
 | :---:   | :---: | :---: |
 | "Strongest" Style Guidebook | Common | At the start of your turn, add a random Weakest card to your hand. Your max hand size is increased by 1. |
 | Army Boots | Common | Once per battle, if your Block is broken, lose any Frail and Vulnerable you have. |
+| Black Training Shirt | Common | At combat start, gain 2 Strength. Once per combat, when you use a Skill card lose Strength. |
 | Chain with Nametags | Uncommon | Every time you gain Block, gain 1 Temporary HP. |
 | Combat Fatigues | Rare | If you both gained Block and haven't used Attack cards the last turn, gain 2 Temporary Strength and your next attack this turn does double damage. |
 | Duffel Bag | Uncommon | For the next 4 non-event, non-boss fights you win, gain in the first 1 Bandage Up, the second 1 Panacea and in each one of the last 2 fights 1 random common relic. |
 | Fighting Gloves | Rare | Right click on it to use. Each 4 rooms, gain one charge. At Rest Rooms, right click on this relic before picking an option to spend all the charges and upgrade 1 chosen card for each charge spent. Starts with 1 charge. |
 | Handcuffs | Rare | Each combat, the first enemy that receives unblocked attack damage gains 3 Unsteady, loses 2 Strength and is Stunned for 1 turn. |
+| Red Gi | Uncommon | If you play 3 attacks in a row this turn, draw 1 card. If it's an Attack, it costs 1 less this turn. |
 | Red Headband | Common | Each turn, discard the first Status or Curse card drawn, then draw another random card from the draw pile if there's any card there. |
 | Spiky Bracers | Uncommon | Each combat, the first 2 Skill or Power cards that cost 2 or more cost 1 less when played and through the rest of the combat. Cost X cards' effects aren't reduced by the reduced cost, when applicable. | 
+| Unceasing Flame | Rare | Right click: the single target of your next Attack lose HP equal to the damage caused (min of 2 HP). Recharges every 6 Attacks. |
 | White Boots | Uncommon | When you draw an attack, do X+1 damage to the last enemy attacked, where X is how many upgrades the attack has. Every third attack draw does 2X+2 damage instead. |
