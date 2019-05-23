@@ -23,10 +23,3 @@
 | Spiky Bracers | Uncommon | Each combat, the first 2 Skill or Power cards that cost 2 or more cost 1 less when played and through the rest of the combat. Cost X cards' effects aren't reduced by the reduced cost, when applicable. | 
 | Unceasing Flame | Rare | Right click: the single target of your next Attack lose HP equal to the damage caused (min of 2 HP). Recharges every 6 Attacks. |
 | White Boots | Uncommon | When you draw an attack, do X+1 damage to the last enemy attacked, where X is how many upgrades the attack has. Every third attack draw does 2X+2 damage instead. |
-
-# Common
-# Uncommon
-# Rare
-# Boss
-# Shop
-# Event
