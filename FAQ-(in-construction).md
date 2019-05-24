@@ -12,7 +12,7 @@ Eventually, I believe that it will, since it's my intent to do it so. Still, the
 
 ## Can you give a timetable of when the mod will be complete?
 
-As a wide guess considering how much work has been done so far, all main planned relics should be done at 2020. Still, life may push this guess to 2021.
+As a wild guess considering how much work has been done so far, all main planned relics should be done at 2020. Still, life may push this guess to 2021.
 
 ## Do you intend to add content inspired by other games?
 
@@ -49,6 +49,8 @@ If your idea is good, but don't fit that frame of work, it won't enter.
 2 - The more polished is the idea, the better is the chance of me wanting to implement it. 
 
 So, "_a relic that adds a Super bar to the player, that gets charges as you hit and gets hit up to a max of 30, and you can use 10 charges to supercharge an Attack or Skill by +50% * charges used/10_" is better than "_would be cool if we could have a Super bar :D_".
+
+And if you have the code for the relic already done, the chances of it entering in somehow increase a LOT, worst case scenario, no problem about you making a mod to this mod for the ideas you want in.
 
 3 - Some argumentation of "_why this idea would be cool for the mod_" is good too. Specially if gets me hyping with the possibilities.
 
