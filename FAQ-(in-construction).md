@@ -42,19 +42,19 @@ Well, as I said above... I'm not going to implement all ideas that show up.
 
 Well, some advice then:
 
-1 - I'm trying to keep the focus in fighting games as inspiration here. 
+**1** - I'm trying to keep the focus in fighting games as inspiration here. 
 
 If your idea is good, but don't fit that frame of work, it won't enter.
 
-2 - The more polished is the idea, the better is the chance of me wanting to implement it. 
+**2** - The more polished is the idea, the better is the chance of me wanting to implement it. 
 
 So, "_a relic that adds a Super bar to the player, that gets charges as you hit and gets hit up to a max of 30, and you can use 10 charges to supercharge an Attack or Skill by +50% * charges used/10_" is better than "_would be cool if we could have a Super bar :D_".
 
 And if you have the code for the relic already done, the chances of it entering in somehow increase a LOT, worst case scenario, no problem about you making a mod to this mod for the ideas you want in.
 
-3 - Some argumentation of "_why this idea would be cool for the mod_" is good too. Specially if gets me hyping with the possibilities.
+**3** - Some argumentation of "_why this idea would be cool for the mod_" is good too. Specially if gets me hyping with the possibilities.
 
-4 - If I don't want to add your idea to the mod even after considering the points above...
+**4** - If I don't want to add your idea to the mod even after considering the points above...
 
 ...well, this is a hobby project of mine, the final decision of what gets in and out is mine. Maybe the idea is good but too complicated, or is too much work for the payoff, or I simply do not want to add it in. At this point, I suggest that if you really, REALLY want that idea as part of a mod, that you prepare yourself and make a mod of your own.
 
