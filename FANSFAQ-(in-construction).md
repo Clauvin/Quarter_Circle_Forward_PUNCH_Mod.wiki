@@ -1,5 +1,19 @@
 # FANSFAQ - Frequently And Not So Frequently Asked Questions
 
+## There are a lot of White Boots as relics!
+
+By effects of causality, White Boots became the image for the relics without a proper image. I'm going to eventually give one image for each relic, but given the small amount of time and man-power available, the priority in development is making relics that work, not that are visually appealing.
+
+## Hey, I found a bug!
+
+Right, make an issue [here](https://github.com/Clauvin/World_Warriors_Mod/issues/new), and if possible add the log of the play session where the bug appeared. As much information about the bug, the better for me to fix it.
+
+## I don't have a Github account, how can I enter in contact with you?
+
+By now, send a message for me in the Discord Slay The Spire's modding channel, I will enter in contact as soon as possible.
+
+Also, in the future I will have an e-mail for contact about this mod, but not at the moment.
+
 ## The mod won't have all that's written in the roadmap done? :(
 
 Eventually, I believe that it will, since it's my intent to do it so. Still, there are three major obstacles that may appear during its development:
