@@ -2,7 +2,9 @@
 
 ## There are a lot of White Boots as relics!
 
-By effects of causality, White Boots became the image for the relics without a proper image. I'm going to eventually give one image for each relic, but given the small amount of time and man-power available, the priority in development is making relics that work, not that are visually appealing.
+By effects of causality, White Boots became the image for the relics without a proper image.
+
+I'm going to eventually give one image for each relic, but given the small amount of time and man-power available, the priority in development is making relics that work, not that are visually appealing.
 
 ## Hey, I found a bug!
 
