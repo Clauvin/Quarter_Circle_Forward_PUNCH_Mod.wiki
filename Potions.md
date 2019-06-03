@@ -1,11 +1,11 @@
 # Potions To Implement
 
-| Name | Rarity | Effect |
-| :---:   | :---: | :---: |
-| Redundant Skeleton (temp name) | Shop | ??? |
-| Redundant Blood (temp name) | Shop | ??? |
+| Name  | Rarity | Effect |
+| :---: |  :---: |  :---: |
+| ????  |  ????  |  ????  |
+| ????  |  ????  |  ????  |
 
 # Potions Implemented
 
 | Name  | Rarity | Effect | Comments |
-| :---: | :---: | :---: | :---: |
+| :---: | :---:  | :---:  |  :---:   |
