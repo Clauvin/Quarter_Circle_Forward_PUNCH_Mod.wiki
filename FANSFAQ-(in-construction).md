@@ -1,4 +1,4 @@
-# FAQ
+# FANSFAQ - Frequently And Not So Frequently Asked Questions
 
 ## The mod won't have all that's written in the roadmap done? :(
 
@@ -18,7 +18,7 @@ As a wild guess considering how much work has been done so far, all main planned
 
 When I started, the focus was to use SSF2: The New Challengers as an inspiration... but then ideas kept showing up. So yes, while the MAIN focus is SSF2:TNC...
 
-...other inspirations will be used, while keeping the focus on fighting games.
+...other inspirations will be used, while keeping the focus primarily on fighting games.
 
 ## Smash Bros will be an inspiration?
 
@@ -32,7 +32,7 @@ Because if I start getting inspirations from Smash Bros, that's a door opened _f
 
 Yes! Make an issue for them.
 
-While I'm not going to implement all ideas that show up, sure, I will read them, if I like them, I may work on them to add them in the mod (_no promises about entering in exactly as initially described by you_), or use them as inspiration for another content.
+While I'm not going to implement all ideas that show up, sure, I will read them, if I like them, I may work to add them in the mod (_no promises about it entering in exactly as initially described by you_), or use them as inspiration for another content.
 
 ## My idea is not in the mod? T_T
 
@@ -44,15 +44,15 @@ Well, some advice then:
 
 **1** - I'm trying to keep the focus in fighting games as inspiration here. 
 
-If your idea is good, but don't fit that frame of work, it won't enter.
+If your idea is good, but don't fit that frame of work, very good chances of it not entering.
 
 **2** - The more polished is the idea, the better is the chance of me wanting to implement it. 
 
 So, "_a relic that adds a Super bar to the player, that gets charges as you hit and gets hit up to a max of 30, and you can use 10 charges to supercharge an Attack or Skill by +50% * charges used/10_" is better than "_would be cool if we could have a Super bar :D_".
 
-And if you have the code for the relic already done, the chances of it entering in somehow increase a LOT, worst case scenario, no problem about you making a mod to this mod for the ideas you want in.
+And if you have the code for the relic already done, the chances of it entering in somehow increase a LOT, worst case scenario, no problem about you making a mod for this mod/a mod of your own adding the ideas you want in.
 
-**3** - Some argumentation of "_why this idea would be cool for the mod_" is good too. Specially if gets me hyping with the possibilities.
+**3** - Some argumentation of "_why this idea would be cool for the mod_" is good too. Especially if gets me hyping with the possibilities.
 
 **4** - If I don't want to add your idea to the mod even after considering the points above...
 
@@ -90,7 +90,7 @@ I can do them, but I'm not an artistically trained person, so it takes a while t
 
 * **Card images**.
 
- Same as above, with the extra difficulty of the image's size.
+Same as above, with the extra difficulty of the image's size.
 
 * **Sound effects**.
 
