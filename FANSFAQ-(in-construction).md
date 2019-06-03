@@ -8,7 +8,7 @@ I'm going to eventually give one image for each relic, but given the small amoun
 
 ## Hey, I found a bug!
 
-Right, make an issue [here](https://github.com/Clauvin/World_Warriors_Mod/issues/new), and if possible add the log of the play session where the bug appeared. As much information about the bug, the better for me to fix it.
+Make an issue [here](https://github.com/Clauvin/World_Warriors_Mod/issues/new), and if possible add the log of the play session where the bug appeared. As much information about the bug, the better for me to fix it.
 
 ## I don't have a Github account, how can I enter in contact with you?
 
