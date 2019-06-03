@@ -7,5 +7,5 @@
 
 # Potions Implemented
 
-| Name  | Rarity | Effect | Comments |
+| Name  | Rarity | Effect | Comment |
 | :---: | :---:  | :---:  |  :---:   |
