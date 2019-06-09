@@ -11,7 +11,7 @@
 | :---:   | :---: | :---: |
 | "Strongest" Style Guidebook | Common | At the start of your turn, add a random Weakest card to your hand. Your max hand size is increased by 1. |
 | Army Boots | Common | Once per battle, if your Block is broken, lose any Frail and Vulnerable you have. |
-| Black Training Shirt | Common | At combat start, gain 2 Strength. Once per combat, when you use a Skill card lose Strength. |
+| Black Training Shirt | Common | At combat start, gain 2 Strength. Once per combat, when you use a Skill card lose 2 Strength. |
 | Chain with Nametags | Uncommon | Every time you gain Block, gain 1 Temporary HP. |
 | Combat Fatigues | Rare | If you both gained Block and haven't used Attack cards the last turn, gain 2 Temporary Strength and your next attack this turn does double damage. |
 | Duffel Bag | Uncommon | For the next 4 non-event, non-boss fights you win, gain in the first 1 Bandage Up, the second 1 Panacea and in each one of the last 2 fights 1 random common relic. |
