@@ -2,8 +2,10 @@
 
 | Name | Rarity | Effect |
 | :---:   | :---: | :---: |
+| Soul Vortex | Boss | ??? |
 | Redundant Skeleton (temp name) | Shop | ??? |
 | Redundant Blood (temp name) | Shop | ??? |
+
 
 # Relics Implemented
 
