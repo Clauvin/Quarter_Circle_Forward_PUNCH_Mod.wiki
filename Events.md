@@ -1,8 +1,8 @@
 # Events To Implement
 
-| Name  | Effect |
+| Name  | Effect | 
 | :---: | :---:  |
-| ????  |  ????  |
+| The Crunching Sound |  ????  |
 
 # Events Implemented
 
