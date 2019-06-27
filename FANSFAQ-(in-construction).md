@@ -42,7 +42,7 @@ No, unless the idea that the game inspires is very **VERY** good.
 
 ## Why not?
 
-Because if I start getting inspirations from Smash Bros, that's a door opened _for basically every game ever made_ to serve as inspiration, and so the mod focus will be diffused, which is not my intent.
+Because if I start getting inspirations from Smash Bros, that's a door opened _for basically, eventually every game ever made_ to serve as inspiration (they added Dragon Quest's Hero, what comes next?!), and so the mod focus will be diffused, which is not my intent.
 
 ## May I give some ideas?
 
