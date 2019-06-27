@@ -18,7 +18,7 @@ Also, in the future I will have an e-mail for contact about this mod, but not at
 
 ## The mod won't have all that's written in the roadmap done? :(
 
-Eventually, I believe that it will, since it's my intent to do it so. Still, there are three major obstacles that may appear during its development:
+Eventually, I believe that it will, since it's my intent to do it so, changes in order and tweaks in milestones aside. Still, there are three major obstacles that may appear during its development:
 
 **1 - Real life issues**: something more important demands my attention. When this happens, I will pause the mod development, coming back when having the time.
 
