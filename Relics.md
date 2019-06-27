@@ -2,7 +2,6 @@
 
 | Name | Rarity | Effect |
 | :---:   | :---: | :---: |
-| Soul Vortex | Boss | ??? |
 | Redundant Skeleton (temp name) | Shop | ??? |
 | Redundant Blood (temp name) | Shop | ??? |
 
@@ -17,8 +16,10 @@
 | Chain with Nametags | Uncommon | Every time you gain Block, gain 1 Temporary HP. |
 | Combat Fatigues | Rare | If you both gained Block and haven't used Attack cards the last turn, gain 2 Temporary Strength and your next attack this turn does double damage. |
 | Duffel Bag | Uncommon | For the next 4 non-event, non-boss fights you win, gain in the first 1 Bandage Up, the second 1 Panacea and in each one of the last 2 fights 1 random common relic. |
+| Extra_Skeleton | Event | Gain 1 Buffer every 5 turns. |
 | Fighting Gloves | Rare | Right click on it to use. Each 4 rooms, gain one charge. At Rest Rooms, right click on this relic before picking an option to spend all the charges and upgrade 1 chosen card for each charge spent. Starts with 1 charge. |
 | Handcuffs | Rare | Each combat, the first enemy that receives unblocked attack damage gains 3 Unsteady, loses 2 Strength and is Stunned for 1 turn. |
+| Neverending Blood | Event | Lose at least 3 HP in combat to set youryRegen to a floored 1/3 of the lost HP, if that helps, up to 7 times. Regains 2 uses when you heal out of combat.
 | Red Gi | Uncommon | If you play 3 attacks in a row this turn, draw 1 card. If it's an Attack, it costs 1 less this turn. |
 | Red Headband | Common | Each turn, discard the first Status or Curse card drawn, then draw another random card from the draw pile if there's any card there. |
 | School Backpack | Uncommon | At the next 5 fights where you can gain a card reward, add a card reward of a not-modded character class that you aren't using. |
