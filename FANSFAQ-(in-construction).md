@@ -4,7 +4,9 @@
 
 By effects of causality, White Boots became the image for the relics without a proper image.
 
-I'm going to eventually give one image for each relic, but given the small amount of time and man-power available, the priority in development is making relics that work, not that are visually appealing.
+I'm going to eventually give one image for each relic, but given the small amount of time and man-power available, the priority in development is making relics that work, not that are visually appealing. 
+
+Still, at the first release relics with White Boots as an image placeholder will have a unique COLORED White Boots placeholder, so at least you will be able to recognize different relics from this mod.
 
 ## Hey, I found a bug!
 
@@ -54,7 +56,11 @@ While I'm not going to implement all ideas that show up, sure, I will read them,
 
 Well, as I said above... I'm not going to implement all ideas that show up.
 
-## But I want it in :(
+## Ha! You are lying just to be nice. Only your ideas will enter here.
+
+A few ideas given already inspired future content. People who had such ideas will have proper recognition once each content is added to the mod.
+
+## But I want mine in :(
 
 Well, some advice then:
 
@@ -114,7 +120,7 @@ While I do have experience creating and mixing sould effects, having someone els
 
 * **Programming content (relics, cards, etc, etc)**.
 
-Also, about art, you don't need to have artistic abilities to help: pointing me to a resource that I can use in game (free, Creative Commons license) helps a lot too.
+Also, about art, you don't need to have artistic abilities to help: pointing me to a resource that I can use in game (free, Creative Commons license) helps a lot too. Same about game design articles.
 
 ## So, I want to help, and don't have the time, but I have **MONEY**! If I pay you some coffee, it helps?
 
