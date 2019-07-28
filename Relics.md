@@ -2,7 +2,7 @@
 
 | Name | Rarity | Effect |
 | :---:   | :---: | :---: |
-
+| ???? | ???? | ???? |
 
 
 # Relics Implemented
