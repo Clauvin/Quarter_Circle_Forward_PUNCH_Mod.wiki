@@ -1,4 +1,4 @@
-(only those which does not exist just for all the main effect of a Relic)
+(only those which does exist beyond being the main effect of a Relic)
 
 | Name | Type | Effect | Comment |
 | :---: | :---: | :---: | :---: |
