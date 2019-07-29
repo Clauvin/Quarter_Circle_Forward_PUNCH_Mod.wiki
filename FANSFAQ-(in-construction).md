@@ -46,6 +46,12 @@ No, unless the idea that the game inspires is very **VERY** good.
 
 Because if I start getting inspirations from Smash Bros, that's a door opened _for basically, eventually every game ever made_ to serve as inspiration (they added Dragon Quest's Hero, what comes next?!), and so the mod focus will be diffused, which is not my intent.
 
+## HEY, X content is not from a fighting game!
+
+99% chance that it is.
+
+At the rare possibility that something don't have a fighting game or at least fighting games culture as a muse, or a) I'm planning to fix that in the future, or b) It has enough of a relation with the mod's main focus to enter (will try to not do that much) or c) It does not relate to the theme but in that specific case, makes complete sense.
+
 ## May I give some ideas?
 
 Yes! Make an issue for them.
