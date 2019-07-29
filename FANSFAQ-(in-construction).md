@@ -40,7 +40,7 @@ When I started, the focus was to use SSF2: The New Challengers as an inspiration
 
 ## Smash Bros will be an inspiration?
 
-No, unless the idea that the game inspires is very **VERY** good.
+No, unless the idea inspired from that game is very **VERY** good.
 
 ## Why not?
 
