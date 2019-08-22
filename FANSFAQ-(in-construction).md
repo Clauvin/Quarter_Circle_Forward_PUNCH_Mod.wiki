@@ -4,7 +4,7 @@
 
 By effects of causality, White Boots became the base image for the relics without one proper.
 
-I'm going to eventually give one image for each relic, but given the small amount of time and man-power available, the priority in development is making relics that work, not that are visually appealing. 
+I'm going to eventually give one proper image for each relic, but given the small amount of time and man-power available, the priority in development is making relics that work, not that are visually appealing. 
 
 ## Hey, I found a bug!
 
