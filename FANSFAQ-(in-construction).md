@@ -1,16 +1,14 @@
 # FANSFAQ - Frequently And Not So Frequently Asked Questions
 
-## There are a lot of White Boots as relics!
+## There are a lot of boots as relics!
 
-By effects of causality, White Boots became the image for the relics without a proper image.
+By effects of causality, White Boots became the base image for the relics without one proper.
 
 I'm going to eventually give one image for each relic, but given the small amount of time and man-power available, the priority in development is making relics that work, not that are visually appealing. 
 
-Still, at the first release relics with White Boots as an image placeholder will have a unique COLORED White Boots placeholder, so at least you will be able to recognize different relics from this mod.
-
 ## Hey, I found a bug!
 
-Make an issue [here](https://github.com/Clauvin/World_Warriors_Mod/issues/new), and if possible add the log of the play session where the bug appeared. As much information about the bug, the better for me to fix it.
+Make an issue [here](https://github.com/Clauvin/World_Warriors_Mod/issues/new), or let a message at this mod's Steam Workshop page and if possible add the log of the play session where the bug appeared. As much information about the bug, the better for me to fix it.
 
 ## I don't have a Github account, how can I enter in contact with you?
 
@@ -64,7 +62,9 @@ Well, as I said above... I'm not going to implement all ideas that show up.
 
 ## Ha! You are lying just to be nice. Only your ideas will enter here.
 
-A few ideas given already inspired future content. People who had such ideas will have proper recognition once each content is added to the mod.
+A few ideas given already inspired future content, and many relics have been improved thanks to ideas, suggestions and critis from people. 
+
+People who gave ideas to new relics will have proper recognition once each content is added to the mod, and all the "who helped with which already there relic" is organized at the Issues page.
 
 ## But I want mine in :(
 
@@ -134,4 +134,4 @@ Also, about art, you don't need to have artistic abilities to help: pointing me 
 
 ...and how many copyright shenanigans I would have to face, that's a problem that I haven't researched yet. That's one of the reasons why the mod is inspired by SSF2:TNC, instead of being a mod directly based on that game.
 
-Anyway, if you want to help with money, make an issue, I will take a look at it.
+Anyway, if you want to help with money, make an issue, enter in contact, I will take a look at it for sure.
