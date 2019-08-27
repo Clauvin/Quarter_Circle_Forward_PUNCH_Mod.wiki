@@ -22,6 +22,6 @@
 | Red Gi | Uncommon | If you play 3 attacks in a row this turn, draw 1 card. If it's an Attack, it costs 1 less this turn. |
 | Red Headband | Common | Each turn, discard the first Status or Curse card drawn, then draw another random card from the draw pile if there's any card there. |
 | School Backpack | Uncommon | At the next 5 fights where you can gain a card reward, add a card reward of a not-modded character class that you aren't using. |
-| Spiky Bracers | Uncommon | Each combat, the first 2 Skill or Power cards that cost 2 or more cost 1 less when played and through the rest of the combat. Cost X cards' effects aren't reduced by the reduced cost, when applicable. | 
+| Spiky Bracers | Uncommon | Each combat, the first 2 Skills that cost 2 or more cost 1 less when played and through the rest of the combat. | 
 | Unceasing Flame | Rare | Right click: the single target of your next Attack lose HP equal to the damage caused (min of 2 HP). Recharges every 6 Attacks. |
 | White Boots | Uncommon | When you draw an attack, do X+1 damage to the last enemy attacked, where X is how many upgrades the attack has. Every third attack draw does 2X+2 damage instead. |
