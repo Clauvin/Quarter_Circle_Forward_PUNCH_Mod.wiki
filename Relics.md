@@ -18,7 +18,7 @@
 | ??? | Rare | ???? |
 | Rainbow Dress | **Multi-Color Uncommon | ???? |
 
-* Player needs 3 card colors at his deck so this can spawn. (Cards which bring other card colors to the combat will be considered, but don't expect that all mods doing this will be covered here)
+** Player needs 3 card colors at his deck so this can spawn. (Cards which bring other card colors to the combat will be considered, but don't expect that all mods doing this will be covered here)
 
 
 # Relics Implemented
