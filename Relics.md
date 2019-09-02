@@ -2,9 +2,6 @@
 
 | Name | Rarity | Effect |
 | :---:   | :---: | :---: |
-| Red Beret | Common | ???? |
-| Green Leotard | Uncommon | ???? |
-| Special Ops Brooch | Silent Rare | ???? |
 | Champion's Cloak | Common | ???? |
 | Wild Herbs Ointment | Uncommon | ???? |
 | Piledriver Treatment Book | Ironclad Rare | ???? |
@@ -21,7 +18,16 @@
 ** Player needs 3 card colors at his deck so this can spawn. (Cards which bring other card colors to the combat will be considered, but don't expect that all mods doing this will be covered here)
 
 
-# Relics Implemented
+
+# Relics at Unstable Github Version Only
+
+| Name | Rarity | Effect |
+| :---:   | :---: | :---: |
+| Red Beret | Common | Each combat, the first time you gain Block, draw 2 cards. |
+| Green Leotard | Uncommon | For each card drawn from effects, gain 2 Block. |
+| Special Ops Insignia | Silent Rare | Once each turn, if you draw 4 cards by effects in a turn, add both Setup and Forethought to your hand, with Ethereal and Exhaust. |
+
+# Relics Implemented at All Versions
 
 | Name  | Rarity | Effect |
 | :---:   | :---: | :---: |
