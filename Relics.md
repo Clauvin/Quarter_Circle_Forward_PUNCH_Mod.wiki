@@ -2,9 +2,6 @@
 
 | Name | Rarity | Effect |
 | :---:   | :---: | :---: |
-| Champion's Cloak | Common | ???? |
-| Wild Herbs Ointment | Uncommon | ???? |
-| Piledriver Treatment Book | Rare | ???? |
 | ???? | ???? | ???? |
 | ???? | ???? | ???? |
 | ???? | ???? | ???? |
@@ -26,6 +23,11 @@
 | Red Beret | Common | Each combat, the first time you gain Block, draw 2 cards. |
 | Green Leotard | Uncommon | For each card drawn from effects, gain 2 Block. |
 | Special Ops Insignia | Silent Rare | Once each turn, if you draw 4 cards by effects in a turn, add both Setup and Forethought to your hand, with Ethereal and Exhaust. |
+| Champion's Cloak | Common | ???? |
+| Wild Herbs Ointment | Uncommon | ???? |
+| Piledriver Treatment Book | Rare | ???? |
+| Cattail | Shop | ??? |
+| Broken Tusk | Common | ??? |
 
 # Relics Implemented at All Versions
 
