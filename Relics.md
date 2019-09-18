@@ -23,11 +23,11 @@
 | Red Beret | Common | Each combat, the first time you gain Block, draw 2 cards. |
 | Green Leotard | Uncommon | For each card drawn from effects, gain 2 Block. |
 | Special Ops Insignia | Silent Rare | Once each turn, if you draw 4 cards by effects in a turn, add both Setup and Forethought to your hand, with Ethereal and Exhaust. |
-| Champion's Cloak | Common | ???? |
-| Wild Herbs Ointment | Uncommon | ???? |
-| Piledriver Treatment Book | Rare | ???? |
-| Cattail | Shop | ??? |
-| Broken Tusk | Common | ??? |
+| Wrestler's Cloak | Common | At Elite/Boss rooms, gain 5 Temporary HP. Right click during your turn to gain 5 Temporary HP and lose this relic. |
+| Wild Herbs Ointment | Uncommon | If you start a combat with more than 30% Max HP and end it with, at most, less 30% Max HP, gain 3 Max HP. |
+| Red Cyclone Teachings | Rare | Each combat, the first 2 Attacks used that cost 3-or-more Stun their target(s), then Exhaust. |
+| Cattail | Shop | Upon pickup and after 7 rooms, gain 1 Smoke Bomb. |
+| Broken Tusk | Common | The first Curse or Status drawn each turn gives one extra damage hit for your Attacks that turn. |
 
 # Relics Implemented at All Versions
 
