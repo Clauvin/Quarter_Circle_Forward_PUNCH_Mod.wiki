@@ -128,10 +128,16 @@ While I do have experience creating and mixing sould effects, having someone els
 
 Also, about art, you don't need to have artistic abilities to help: pointing me to a resource that I can use in game (free, Creative Commons license) helps a lot too. Same about game design articles.
 
+* **Localization to other languages**.
+
+Localization is a tough job since the more languages are supported by one person, more work you end up having for every content made. Because of that, the ideal situation is one where each language is mantained by different people. So, if you want to make this mod readable in other language, step in and check those JSONs :)
+
 ## So, I want to help, and don't have the time, but I have **MONEY**! If I pay you some coffee, it helps?
 
-...that depends. Donations mean that I would be able to not work for a while to spend that time in the mod. That would be good... but how much time I have that can be focused in this mod depends of how much money I do receive, how much is received regulary each month, which work I have already agreed to do elsewhere...
+Ok, I checked this out and... no.
 
-...and how many copyright shenanigans I would have to face, that's a problem that I haven't researched yet. That's one of the reasons why the mod is inspired by SSF2:TNC, instead of being a mod directly based on that game.
+Weird? Well, this mod is mainly inspired in Capcom copyrighted content. If I start making money of stuff they have the copyright, I may face judicial shenanigans.
 
-Anyway, if you want to help with money, make an issue, enter in contact, I will take a look at it for sure.
+Because of that, future mods probably will base themselves in original content and for those, I will gladly accept money for coffee, tea, juice but mainly be able to not work for a while and spend that paid time in those mods.
+
+Now, if you want to directly pay stuff for me as a new computer (HAHAHAHAHAHAHAHAHA), dunno, have to check that.
