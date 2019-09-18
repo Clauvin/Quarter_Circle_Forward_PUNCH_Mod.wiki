@@ -92,7 +92,7 @@ In that case, see the question below.
 
 Sure! 
 
-Know (and if you don't, start learning, you can do it!) programming, game design and Java basics, start [here](https://github.com/daviscook477/BaseMod/wiki) and check out the Slay The Spire's Discord server, the #modding channel there is a great place for tips, some fun and questions about the game code.
+Know (and if you don't, start learning, you can do it!) programming, game design and Java basics, start [here](https://github.com/daviscook477/BaseMod/wiki) and check out the Slay The Spire's Discord server, the #modding channel there is a great place for tips, some fun and questions about the game code... just don't be shy to ask questions if by some reason is going off-topic, if people know the answer, they will answer. :)
 
 Also, when there, check the pins.
 
