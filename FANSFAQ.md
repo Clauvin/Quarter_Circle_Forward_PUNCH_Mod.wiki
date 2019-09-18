@@ -62,7 +62,7 @@ Well, as I said above... I'm not going to implement all ideas that show up.
 
 ## Ha! You are lying just to be nice. Only your ideas will enter here.
 
-A few ideas given already inspired future content, and many relics have been improved thanks to ideas, suggestions and critis from people. 
+A few ideas given already inspired future content, and many relics have been improved thanks to ideas, suggestions and critics from people. 
 
 People who gave ideas to new relics will have proper recognition once each content is added to the mod, and all the "who helped with which already there relic" is organized at the Issues page.
 
