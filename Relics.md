@@ -6,8 +6,6 @@
 | ???? | ???? | ???? |
 | ???? | ???? | ???? |
 | ???? | ???? | ???? |
-| ???? | ???? | ???? |
-| ???? | ???? | ???? |
 | ??? | Rare | ???? |
 | ??? | Rare | ???? |
 | Rainbow Dress | **Multi-Color Uncommon | ???? |
@@ -28,6 +26,9 @@
 | Red Cyclone Teachings | Rare | Each combat, the first 2 Attacks used that cost 3-or-more Stun their target(s), then Exhaust. |
 | Cattail | Shop | Upon pickup and after 7 rooms, gain 1 Smoke Bomb. |
 | Broken Tusk | Common | The first Curse or Status drawn each turn gives one extra damage hit for your Attacks that turn. |
+| Necklace of Skulls | Uncommon |  When you remove a card, Upgrade a card in your deck. (Won't work with the Vampires event by now) |
+| Lotus Statue | Rare | Right click at a Rest Site before picking an option to remove at most 1 card per charge spent. Gain 1 charge when you remove a card without using this relic's effect. (Won't work with the Vampires event by now). |
+
 
 # Relics Implemented at All Versions
 
