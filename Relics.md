@@ -28,7 +28,7 @@
 | Broken Tusk | Common | The first Curse or Status drawn each turn gives one extra damage hit for your Attacks that turn. |
 | Necklace of Skulls | Uncommon |  When you remove a card, Upgrade a card in your deck. (Won't work with the Vampires event by now) |
 | Lotus Statue | Rare | Right click at a Rest Site before picking an option to remove at most 1 card per charge spent. Gain 1 charge when you remove a card without using this relic's effect. (Won't work with the Vampires event by now) |
-
+| Rainbow Brush | Custom Modifier | Every 5 cards played, add this turn's randomized card to your hand. It costs 1-less and has Retain, unless it's a Status or Curse. |
 
 # Relics Implemented at All Versions
 
