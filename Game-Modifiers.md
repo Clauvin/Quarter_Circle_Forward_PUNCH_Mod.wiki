@@ -1,6 +1,6 @@
 | Name | Type | Comment |
 | :---:   | :---: | :---: |
-| Wandering Warrior | Start with Duffel Bag, Fighting Gloves and Red Headband. | Is not perfect, but allows you to have one basic answer against anything the game throws you. Or at least, that's the intention. |
+| Wandering Warrior | Start with Duffel Bag, Fighting Gloves and Red Headband. | Allows you to have one basic answer against anything the game throws you. |
 | Blue Jade | Start with Spiky Bracers, White Boots and Handcuffs. | More time, more damage, more Skills. |
 | Indestructible Fortress | Start with Army Boots, Chain With Nametags and Combat Fatigues. | Blocking is good, blocking without using Attack cards is better. |
 | Blazing Fist | Start with Black Training Shirt, Red Gi and Unceasing Flame | Attack, attack, attack, then attack a bit more. |
