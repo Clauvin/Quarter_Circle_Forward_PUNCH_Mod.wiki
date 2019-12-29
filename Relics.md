@@ -19,7 +19,7 @@
 | Lotus Statue | Rare | Right click at a Rest Site before picking an option to remove at most 1 card per charge spent. Gain 1 charge when you remove a card without using this relic's effect. (Won't work with the Vampires event by now) |
 | Necklace of Skulls | Uncommon |  When you remove a card, Upgrade a card in your deck. (Won't work with the Vampires event by now) |
 | Neverending Blood | Event | Lose at least 3 HP in combat to set your Regen to a floored 1/3 of the lost HP, if that helps, up to 7 times. Regains 2 uses when you heal out of combat.
-| Rainbow Brush | Custom Modifier | Every 5 cards played, add this turn's randomized card to your hand. It costs 1-less and has Ethereal (won't cost 0) or Exhaust, unless it's a #rStatus or #rCurse."
+| Rainbow Brush | Custom Modifier | Every 5 cards played, add this turn's randomized card to your hand. It costs 1-less and has Ethereal (won't cost 0) or Exhaust, unless it's a Status or Curse. |
 | Red Beret | Common | Each combat, the first time you gain Block, draw 2 cards. |
 | Red Cyclone Teachings | Rare | Each combat, the first 2 Attacks used that cost 3-or-more Stun their target(s), then Exhaust. |
 | Red Gi | Uncommon | If you play 3 attacks in a row this turn, draw 1 card. If it's an Attack, it costs 1 less this turn. |
