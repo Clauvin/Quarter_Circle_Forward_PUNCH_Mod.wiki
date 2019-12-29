@@ -4,7 +4,7 @@
 
 | Name  | Rarity | Effect |
 | :---:   | :---: | :---: |
-| Mixed Paint Bucket | Uncommon | At combat start, for each card color in your hand, add one #bPallete #bPick to your hand, with Retain and Exhaust. |
+| Mixed Paint Bucket | Uncommon | At combat start, for each card color in your hand, add one Pallete Pick to your hand, with Retain and Exhaust. |
 | Primary_Brush | Rare, Won't Spawn for TheArtist | Every 3 Attacks played, Paint 2 Red. Every 3 Skills played, Paint 2 Green. Every 3 Powers played, Paint 2 Blue. |
 
 # Relics Implemented at All Versions
