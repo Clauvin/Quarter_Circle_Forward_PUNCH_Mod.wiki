@@ -29,7 +29,6 @@ Once the image is done, send it to me as a .png, preferably with a copy in the f
 * Extra Skeleton
 * Green Leotard
 * Lotus Statue
-* Neverending Blood
 * Rainbow Brush
 * Red Beret
 * Red Cyclone Teachings
