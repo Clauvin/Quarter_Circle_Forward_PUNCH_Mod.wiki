@@ -18,6 +18,8 @@ Use the template above when making your relics. In terms of scale, the images sh
 
 Once the image is done, send it to me as a .png, preferably with a copy in the format of the program you used to create it, if the image has multiple layers, it makes easier for me to adjust things later if necessary.
 
+Other thing to be sent is a copy in .png of the image, but fully black: that's needed for the relic outline.
+
 # List of Current Relics Needing Art
 
 * Army Boots
