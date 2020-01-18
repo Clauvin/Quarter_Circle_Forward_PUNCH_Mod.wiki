@@ -20,21 +20,21 @@ Once the image is done, send it to me as a .png, preferably with a copy in the f
 
 # List of Current Relics Needing Art
 
-Army Boots
-Black Training Shirt
-Broken Tusk
-Chain With Nametags
-Combat Fatigues
-Crimson Sash
-Extra Skeleton
-Green Leotard
-Lotus Statue
-Neverending Blood
-Rainbow Brush
-Red Beret
-Red Cyclone Teachings
-School Backpack
-Special Ops Insignia
-Strongest Style Manual
-Unceasing Flame
-Wild Herbs Ointment
+* Army Boots
+* Black Training Shirt
+* Broken Tusk
+* Chain With Nametags
+* Combat Fatigues
+* Crimson Sash
+* Extra Skeleton
+* Green Leotard
+* Lotus Statue
+* Neverending Blood
+* Rainbow Brush
+* Red Beret
+* Red Cyclone Teachings
+* School Backpack
+* Special Ops Insignia
+* Strongest Style Manual
+* Unceasing Flame
+* Wild Herbs Ointment
