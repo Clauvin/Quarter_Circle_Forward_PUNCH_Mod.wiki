@@ -21,7 +21,7 @@ None.
 | Chain with Nametags | Uncommon | Every time you gain Block, gain 1 Temporary HP. |
 | Crimson Sash | Boss | Gain [E] at the start of your turn. You recover 50% less HP from healing. |
 | Combat Fatigues | Rare | If you both gained Block and haven't used Attack cards the last turn, gain 2 Temporary Strength and your next attack this turn does double damage. |
-| Dark Gi | Boss | When you spend [E] to play a card, draw a card. Lose #b35% of your Max HP. |
+| Dark Gi | Boss | When you spend [E] to play a card, draw a card. Lose 35% of your Max HP. |
 | Duffel Bag | Uncommon | For the next 4 non-event, non-boss fights you win, gain in the first 1 Bandage Up, the second 1 Panacea and in each one of the last 2 fights 1 random common relic. |
 | Extra Skeleton | Event | Gain 1 Buffer every 5 turns. |
 | Green Leotard | Uncommon | For each card drawn from effects, gain 2 Block. |
