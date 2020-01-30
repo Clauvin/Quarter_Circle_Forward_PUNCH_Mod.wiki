@@ -1,5 +1,7 @@
 # Relics at Unstable Github Version Only
 
+None.
+
 # Relics that appear only with TheArtist Mod being used:
 
 | Name  | Rarity | Effect |
