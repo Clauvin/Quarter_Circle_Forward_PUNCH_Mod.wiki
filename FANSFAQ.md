@@ -1,8 +1,8 @@
 # FANSFAQ - Frequently And Not So Frequently Asked Questions
 
-## There are a lot of boots as relics!
+## There were a lot of boots as relics!
 
-By effects of causality, White Boots became the base image for the relics without one proper. The 1.0 update will replace all temp boots images with proper relic images.
+By effects of causality, White Boots became the base image for the relics without one proper. The 1.0 update replaced all temp boots images with proper relic images.
 
 ## Hey, I found a bug!
 
@@ -14,21 +14,11 @@ By now, send a message for me in the Discord Slay The Spire's modding channel, I
 
 ## The mod won't have all that's written in the roadmap done? :(
 
-It will, since it's my intent to do it so (this does not count the "Ideas That Probably Won't Enter Because Of Feature Creep and Fatigue" part). Still, there are three major obstacles that may appear during its development:
-
-**1 - Real life issues**: something more important demands my attention. When this happens, I will pause the mod development, coming back when having the time.
-
-**2 - Base game updates breaking the mod**: if this happens, I will have to shift my work from creating new content to fix old content.
-
-**3 - Loss of fun**: this is a hobby project. If the fun in working at it is lost, I will find it back, but that may take a while.
-
-## Can you give a timetable of when the mod will be complete?
-
-2021, if roadblocks do not show up - the mod is mostly done, the biggest thing left to add are the relic images - code and balance changes probably are already in, depending of when you're reading this.
+The "Ideas That Won't Enter Because Of Feature Creep and Fatigue" list is there for a reason. Sorry about that, but this mod is a hobby project, not a job, and while my initial intention was to do the things on that list... in the end, I got tired, and adding those things now look like a chore.
 
 ## Do you intend to add content inspired by other games in the future?
 
-The one thing I think I could add in the future, after v1.0, are relics based on fighting games. That said, do not hold your breath, I'm mostly done with this mod.
+The one thing I think I maaaaaybe could add in the future, after v1.0, are relics based on fighting games. That said, do not hold your breath, I'm mostly done with this mod.
 
 ## May I give some ideas?
 
